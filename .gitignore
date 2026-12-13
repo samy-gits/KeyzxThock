@@ -1,0 +1,7 @@
+*.zip
+build/
+.gradle/
+local.properties
+*.apk
+*.log
+.env

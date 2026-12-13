@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KeyzxThock</string>
+    <string name="accessibility_service_description">Detects physical keyboard key presses for local sound playback. It does not retrieve window content or typed text.</string>
+</resources>
